@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HACKED BY SAHM</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Changa:wght@400;700&family=Orbitron:wght@700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+            background-color: #0b0b0b;
+            font-family: 'Share Tech Mono', 'Changa', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* شبكة المربعات الدقيقة في الخلفية مثل الصورة تماماً */
+        body::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-size: 30px 30px;
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+            z-index: 1;
+        }
+
+        /* تأثير التعتيم والظلال على أطراف الشاشة */
+        body::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at center, rgba(15, 10, 10, 0.5) 0%, #050505 90%);
+            z-index: 2;
+        }
+
+        /* حاوية الشاشة الرئيسية المصممة بدقة */
+        .cyber-screen {
+            position: relative;
+            z-index: 3;
+            width: 950px;
+            max-width: 95vw;
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* 1. الشريط العلوي (Top Status) */
+        .top-status-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5px 30px;
+            background: rgba(255, 255, 255, 0.01);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .top-status-bar .blue-num {
+            font-family: 'Orbitron', sans-serif;
+            color: #005cff;
+            font-weight: 900;
+            font-size: 20px;
+            text-shadow: 0 0 10px rgba(0, 92, 255, 0.5);
+        }
+
+        .top-status-bar .center-glitch {
+            font-family: 'Changa', sans-serif;
+            color: #ff3366;
+            font-size: 16px;
+            letter-spacing: 1px;
+            text-shadow: 0 0 8px rgba(255, 51, 102, 0.4);
+        }
+
+        .top-status-bar .white-num {
+            font-family: 'Orbitron', sans-serif;
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        /* 2. قسم المحتوى العلوي (الصورة الشخصية داخل الإطار المزدوج الخافت) */
+        .middle-portrait-area {
+            display: flex;
+            justify-content: center;
+            margin-top: 10px;
+        }
+
+        .inner-frame {
+            border: 1px solid rgba(255, 51, 102, 0.25);
+            padding: 4px;
+            background: rgba(0, 0, 0, 0.4);
+            position: relative;
+        }
+
+        /* خط التحديد الخارجي الخفيف جداً المماثل للصورة */
+        .inner-frame::before {
+            content: "";
+            position: absolute;
+            inset: -8px;
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            pointer-events: none;
+        }
+
+        .inner-frame img {
+            width: 480px;
+            max-width: 100%;
+            display: block;
+            filter: grayscale(100%) contrast(120%) brightness(85%);
+            border: 1px solid rgba(255, 51, 102, 0.3);
+        }
+
+        /* 3. النص الضخم في المنتصف بدقة الألوان وتأثير التوهج الوردي/الأحمر الصارخ */
+        .hacked-title {
+            text-align: center;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 48px;
+            font-weight: 900;
+            color: #e5e5e5;
+            letter-spacing: 3px;
+            margin: 10px 0;
+            text-shadow: 
+                0 0 10px rgba(255, 255, 255, 0.3),
+                0 0 20px rgba(255, 51, 102, 0.5),
+                2px 2px 0px #ff0044;
+        }
+
+        /* 4. القسم السفلي المقسم بدقة الجريد والصورة لجزئين */
+        .lower-layout {
+            display: flex;
+            gap: 20px;
+            height: 48%;
+        }
+
+        /* لوحة الترمنال (اليسار) */
+        .terminal-panel {
+            flex: 2;
+            background: rgba(5, 5, 5, 0.9);
+            border: 1px solid rgba(255, 51, 102, 0.15);
+            border-radius: 4px;
+            padding: 15px 20px;
+            display: flex;
+            flex-direction: column;
+            box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.8);
+        }
+
+        .terminal-top-row {
+            color: #00ff66;
+            font-size: 16px;
+            margin-bottom: 12px;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            font-family: 'Share Tech Mono', monospace;
+        }
+
+        .terminal-top-row .window-dots {
+            color: rgba(255, 51, 102, 0.3);
+            letter-spacing: -2px;
+            font-weight: bold;
+        }
+
+        .terminal-main-text {
+            color: #00ff66; /* لون النص الفسفوري الدقيق للهاك */
+            font-family: 'Changa', sans-serif;
+            font-size: 14px;
+            line-height: 1.6;
+            text-align: right;
+            direction: rtl;
+        }
+
+        .terminal-main-text .cmd-prompt {
+            color: #ff3366;
+            font-family: 'Share Tech Mono', monospace;
+            direction: ltr;
+            text-align: left;
+            margin-bottom: 5px;
+        }
+
+        .terminal-main-text .highlight-white {
+            color: #ffffff;
+            font-weight: bold;
+        }
+
+        /* لوحة الرسوم البيانية والمراقبة (اليمين) */
+        .data-stats-panel {
+            flex: 1;
+            background: rgba(4, 4, 4, 0.85);
+            border: 1px solid rgba(255, 51, 102, 0.12);
+            border-radius: 4px;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .grid-stat-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: #ff3366;
+            font-size: 13px;
+            margin-bottom: 6px;
+            font-family: 'Changa', sans-serif;
+        }
+
+        .bars-flex-wrapper {
+            flex-grow: 1;
+            margin-right: 12px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .bar-outer-shell {
+            width: 100%;
+            height: 10px;
+            background: rgba(255, 0, 68, 0.03);
+            border: 1px solid rgba(255, 51, 102, 0.25);
+        }
+
+        .bar-inner-fill {
+            height: 100%;
+            background: #ff3366;
+            box-shadow: 0 0 6px #ff3366;
+        }
+
+        /* شبكة الرسم البياني السفلي المخطط */
+        .bottom-analysis-graph {
+            height: 60px;
+            border-left: 1px dashed rgba(255, 51, 102, 0.3);
+            border-bottom: 1px dashed rgba(255, 51, 102, 0.3);
+            position: relative;
+            margin-top: 5px;
+            background: linear-gradient(rgba(255, 51, 102, 0.02) 1px, transparent 1px);
+            background-size: 10px 10px;
+        }
+
+        .bottom-analysis-graph .graph-label {
+            position: absolute;
+            bottom: 2px;
+            left: 5px;
+            color: rgba(255, 51, 102, 0.3);
+            font-size: 9px;
+            font-family: 'Share Tech Mono', monospace;
+        }
+
+        /* التذييل (Footer الأسفل الخافت جداً) */
+        .bottom-credits-text {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.15);
+            font-size: 10px;
+            letter-spacing: 2px;
+            margin-top: 10px;
+            font-family: 'Share Tech Mono', monospace;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="cyber-screen">
+        
+        <div class="top-status-bar">
+            <span class="blue-num">17</span>
+            <span class="center-glitch">اشششششششششششترك</span>
+            <span class="white-num">250</span>
+        </div>
+
+        <div class="middle-portrait-area">
+            <div class="inner-frame">
+                <img src="https://gifdb.com/images/high/puppet-with-fire-exdjlk4bbjsk381m.gif" alt="Target Portrait">
+            </div>
+        </div>
+
+        <div class="hacked-title">HACKED BY SAHM</div>
+
+        <div class="lower-layout">
+            
+            <div class="data-stats-panel">
+                <div>
+                    <div class="grid-stat-item">
+                        <div class="bars-flex-wrapper">
+                            <div class="bar-outer-shell"><div class="bar-inner-fill" style="width: 75%;"></div></div>
+                        </div>
+                        <span>الشبكة</span>
+                    </div>
+                    <div class="grid-stat-item">
+                        <div class="bars-flex-wrapper">
+                            <div class="bar-outer-shell"><div class="bar-inner-fill" style="width: 40%;"></div></div>
+                        </div>
+                        <span>النظام</span>
+                    </div>
+                    <div class="grid-stat-item">
+                        <div class="bars-flex-wrapper">
+                            <div class="bar-outer-shell"><div class="bar-inner-fill" style="width: 65%;"></div></div>
+                        </div>
+                        <span>النظام</span>
+                    </div>
+                    <div class="grid-stat-item">
+                        <div class="bars-flex-wrapper">
+                            <div class="bar-outer-shell"><div class="bar-inner-fill" style="width: 20%;"></div></div>
+                        </div>
+                        <span>النظام</span>
+                    </div>
+                    <div class="grid-stat-item">
+                        <div class="bars-flex-wrapper">
+                            <div class="bar-outer-shell"><div class="bar-inner-fill" style="width: 85%;"></div></div>
+                        </div>
+                        <span>الشبكة</span>
+                    </div>
+                </div>
+
+                <div class="bottom-analysis-graph">
+                    <span class="graph-label">date analysis</span>
+                </div>
+            </div>
+
+            <div class="terminal-panel">
+                <div class="terminal-top-row">
+                    <span class="window-dots">ooo</span>
+                    <span>discord.gg/023</span>
+                </div>
+                <div class="terminal-main-text">
+                    <div class="cmd-prompt">mystery@system:~$ why?</div>
+                    <p style="margin-top: 5px;">السلام عليكم ورحمة الله وبركاته : <span class="highlight-white">SAHM</span></p>
+                    <p class="highlight-white" style="margin-right: 10px;">لا نعتدي بل نرد العادية مراجعة باندي مطلب</p>
+                    <p style="margin-top: 6px; text-shadow: 0 0 5px rgba(0, 255, 102, 0.2);">تبندت قبل اربع سنين ظلم وبهتان وانا كنت اداري طموح منكم وفيكم ولم اعطى حق وفرصة التبرير وحاولنا التواصل السلمي اكثر من مره ولا يوجد اي رد استقطبوا مواهب الشباب السعوديين افضل من استخدامها ضدكم.</p>
+                    <p class="highlight-white" style="margin-top: 8px;">_#السيرفر_مليان_ثغرات</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="bottom-credits-text">
+            OFFICALY BLACKHAMMER • SAHMNETWORK
+        </div>
+
+    </div>
+
+    <audio autoplay loop>
+        <source src="aa.mp3" type="audio/mpeg">
+    </audio>
+
+</body>
+</html>
